@@ -1,0 +1,2 @@
+348e72cd27427fb9699997d26241cce7fe42234fe62164f42133e5db6d1cb139  FileZilla-3.72.1-r11710-Windows-x64-Portable.zip
+2986ab127b605d5d67d7341ddb62a3264dbc86a5ad9434eea9b9caeefbed9c14  FileZilla-3.72.1-r11710-clean-source.zip
