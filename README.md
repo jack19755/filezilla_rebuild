@@ -4,11 +4,14 @@
 
 ## 下载与使用
 
-- [下载 Windows x64 便携版 ZIP](https://github.com/jack19755/filezilla_rebuild/raw/refs/heads/main/dist/FileZilla-3.72.1-r11710-Windows-x64-Portable.zip)
-- [下载对应源码 ZIP](https://github.com/jack19755/filezilla_rebuild/raw/refs/heads/main/dist/FileZilla-3.72.1-r11710-clean-source.zip)
+- [下载 FileZilla Windows x64 便携版 ZIP](https://github.com/jack19755/filezilla_rebuild/raw/refs/heads/main/dist/FileZilla-3.72.1-r11710-Windows-x64-Portable.zip)
+- [下载 PuTTY Windows x64 便携版（单文件 EXE，1.48 MiB）](https://github.com/jack19755/filezilla_rebuild/raw/refs/heads/main/putty.exe)
+- [下载 FileZilla 对应源码 ZIP](https://github.com/jack19755/filezilla_rebuild/raw/refs/heads/main/dist/FileZilla-3.72.1-r11710-clean-source.zip)
 - [查看两个 ZIP 的 SHA-256 校验值](dist/FileZilla-3.72.1-r11710-SHA256.txt)
 
-将便携版完整解压到有写入权限的文件夹，双击 `filezilla.exe`。请保留同目录的 DLL、资源和 `fzdefaults.xml`。GitHub 的 **Code → Download ZIP** 会下载整个仓库。
+下载 **PuTTY** 后，将 `putty.exe` 放在可写的文件夹中，双击即可运行。会话配置和主机密钥记录保存在同目录的 `PuTTY-data` 文件夹中。换电脑时请将它和 `putty.exe` 一起复制。
+
+使用 **FileZilla** 时，请将便携版 ZIP 完整解压到可写的文件夹，再双击 `filezilla.exe`。请保留同目录的 DLL、资源和 `fzdefaults.xml`。GitHub 的 **Code → Download ZIP** 会下载整个仓库。
 
 配置、站点和队列保存在 `settings`，资源缓存保存在 `cache`。移动时先退出应用，再复制整个目录。分享时请使用原始压缩包，以免泄露个人数据。
 
